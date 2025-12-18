@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch Application</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Stopwatch</h1>
+        <div class="main-display-wrapper">
+            <div class="stopwatch-display">
+                <span id="display">00:00:00</span>
+            </div>
+            <div class="fastest-lap-section">
+                <h3>Fastest Lap</h3>
+                <div id="fastestLapDisplay" class="fastest-lap-display">--:--:--</div>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="startBtn" class="btn btn-start">Start</button>
+            <button id="pauseBtn" class="btn btn-pause" disabled>Pause</button>
+            <button id="resetBtn" class="btn btn-reset">Reset</button>
+            <button id="lapBtn" class="btn btn-lap" disabled>Lap</button>
+        </div>
+        <div class="lap-section">
+            <h2>Lap Times</h2>
+            <div id="lapList" class="lap-list"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
